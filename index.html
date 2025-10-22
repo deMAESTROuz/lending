@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="header_col">
+                <button class="hamburger_menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="menu-icon">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"></path>
+                    </svg>
+                </button>
+                <ul class="nav_list">
+                    <li class="nav_item">
+                        <a href="#" class="nav_link">Info</a>
+                    </li>
+                    <li class="nav_item">
+                        <a href="#" class="nav_link">Blog</a>
+                    </li>
+                    <li class="nav_item">
+                        <a href="#" class="nav_link">Contacts</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="header_box">
+                <a href="#" class="header_box_link">Log in</a>
+                <a href="#" class="header_box_link">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+        <ul>
+            <li><a href="#">Info</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contacts</a></li>
+        </ul>
+        <button class="sidebar_close" id="closeSidebar">close<i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero_col">
+                <h2 class="hero_col_title">
+                    Lorem dolor sit.
+                </h2>
+                <p class="hero_col_text">
+                    Consectetur adipiscing elit, sed do tempo incididunt labore et dolore magna aliqua. Duis enim ad
+                    minim veniam, quis nostrud.
+                </p>
+                <div class="hero_col_box">
+                    <button class="hero_col_box_btn">
+                        Start
+                    </button>
+                    <input type="text" placeholder="Enter your e-mail" class="header_col_input">
+                </div>
+            </div>
+            <img src="./img/hero/hero.jpg" alt="" class="hero_img">
+        </div>
+    </section>
+
+
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
